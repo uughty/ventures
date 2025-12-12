@@ -4,6 +4,9 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import heroVideo from '../assets/videos/hero.mp4';
+
+
 import { Search, MapPin, Calendar, Users, Star, Clock, Menu, LogOut, User, Settings } from "lucide-react";
 import { 
   DropdownMenu, 
@@ -137,20 +140,24 @@ const Index = () => {
 
       {/* Hero with Search */}
       <section className="relative h-[500px] overflow-hidden">
-        <img
-          src={heroImage}
-          alt="Safari landscape"
-          className="absolute inset-0 w-full h-full object-cover"
-        />
-        <div className="absolute inset-0 bg-gradient-to-r from-black/60 to-black/30"></div>
-        <div className="relative z-10 max-w-4xl mx-auto px-4 h-full flex flex-col items-center justify-center text-center">
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-4 animate-fade-in">
-            Discover Your Next Safari Adventure
-          </h1>
-          <p className="text-lg md:text-xl text-white/90 mb-8 max-w-2xl">
-            Experience the wildlife and landscapes of Africa with expert guides
-          </p>
-          
+   <video
+    autoPlay
+    loop
+    muted
+    playsInline
+    className="absolute inset-0 w-full h-full object-cover"
+  >
+    <source src={heroVideo} type="video/mp4" />
+    Your browser does not support the video tag.
+  </video>
+  <div className="absolute inset-0 bg-gradient-to-r from-black/60 to-black/30"></div>
+  <div className="relative z-10 max-w-4xl mx-auto px-4 h-full flex flex-col items-center justify-center text-center">
+    <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-4 animate-fade-in">
+      Discover Your Next Safari Adventure
+    </h1>
+    <p className="text-lg md:text-xl text-white/90 mb-8 max-w-2xl">
+      Experience the wildlife and landscapes of Africa with expert guides
+    </p>   
           {/* Search Box */}
           <Card className="w-full max-w-3xl shadow-2xl">
             <CardContent className="p-4">
